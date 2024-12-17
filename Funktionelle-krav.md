@@ -1,5 +1,5 @@
-Funktionelle krav for CPH Fitness
-Brugeroprettelse:
+                                                        **Funktionelle krav for CPH Fitness**
+           Brugeroprettelse:
 Brugeren skal kunne oprette en konto med deres højde, vægt og alder.
 Brugeren skal kunne vælge et mål (fx vægttab, muskelopbygning, eller vægtvedligeholdelse) fra en foruddefineret liste.
 Træningsregistrering:
