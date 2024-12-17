@@ -1,4 +1,4 @@
-                                                  **Funktionelle krav for CPH Fitness**
+                                                  **Funktionelle krav for CPH Fitness Brainstorm**
 
                                                            Brugeroprettelse:
 * Brugeren skal kunne oprette en konto med deres højde, vægt og alder.
