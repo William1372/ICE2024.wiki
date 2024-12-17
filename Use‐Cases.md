@@ -1,4 +1,5 @@
-Use cases for CPH Fitness
+                                                                    Use-cases for CPH Fitness
+
 **UC1 login:**
 Brugeren skal ved programmets start blive mødt med valget om enten at logge ind eller oprette en ny bruger. Her skal systemet spørge om brugernavn og password.
 Hvis en bruger oprettes, gemmes den i databasen; hvis en bruger logger ind, skal brugerens data hentes. 
