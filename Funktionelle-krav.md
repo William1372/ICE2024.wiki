@@ -34,7 +34,8 @@
 
                                                                Fremskridts-grafik:
 * Systemet skal vise grafer, der illustrerer brugerens fremskridt over tid, baseret på mål og aktivitet.
-* Træningsplan forslag:
+
+                                                             Træningsplan forslag:
 * Systemet skal kunne give brugeren forslag til træningsplaner baseret på deres mål og nuværende fitnessniveau.
 
                                                               Ugentlige "Check-ins":
